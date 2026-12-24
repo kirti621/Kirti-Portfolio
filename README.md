@@ -54,13 +54,13 @@ Here is the folder structure of this app.
     |-- components/
       |--- canvas/
       |--- about.tsx
-      |--- banner.tsx
       |--- contact.tsx
       |--- experience.tsx
       |--- feedbacks.tsx
       |--- footer.tsx
       |--- hero.tsx
       |--- index.ts
+      |--- leetcode.tsx
       |--- loader.tsx
       |--- navbar.tsx
       |--- tech.tsx
@@ -88,6 +88,7 @@ Here is the folder structure of this app.
   |- .gitignore
   |- index.html
   |- netlify.toml
+  |- package-lock.json
   |- package.json
   |- pnpm-lock.yaml
   |- pnpm-workspace.yaml
@@ -182,31 +183,30 @@ Useful resources and dependencies that are used in 3D Portfolio.
 
 <!--- DEPENDENCIES_START --->
 - [@netlify/functions](https://www.npmjs.com/package/@netlify/functions): ^6.1.1
-- [@netlify/vite-plugin](https://www.npmjs.com/package/@netlify/vite-plugin): ^3.0.1
-- [@react-three/drei](https://www.npmjs.com/package/@react-three/drei): ^10.7.9
-- [@react-three/fiber](https://www.npmjs.com/package/@react-three/fiber): ^9.8.2
+- [@netlify/vite-plugin](https://www.npmjs.com/package/@netlify/vite-plugin): ^2.7.0
+- [@react-three/drei](https://www.npmjs.com/package/@react-three/drei): ^9.122.0
+- [@react-three/fiber](https://www.npmjs.com/package/@react-three/fiber): ^8.18.0
 - [@tailwindcss/vite](https://www.npmjs.com/package/@tailwindcss/vite): ^4.3.5
 - [@types/node](https://www.npmjs.com/package/@types/node): ^26.6.6
-- [@types/react](https://www.npmjs.com/package/@types/react): ^19
-- [@types/react-dom](https://www.npmjs.com/package/@types/react-dom): ^19
+- [@types/react](https://www.npmjs.com/package/@types/react): ^18.3.18
+- [@types/react-dom](https://www.npmjs.com/package/@types/react-dom): ^18.3.5
 - [@types/react-vertical-timeline-component](https://www.npmjs.com/package/@types/react-vertical-timeline-component): ^3.3.6
 - [@vitejs/plugin-react](https://www.npmjs.com/package/@vitejs/plugin-react): ^6.3.0
 - [clsx](https://www.npmjs.com/package/clsx): ^2.1.1
 - [framer-motion](https://www.npmjs.com/package/framer-motion): ^14.14.0
 - [maath](https://www.npmjs.com/package/maath): ^0.10.8
-- [react](https://www.npmjs.com/package/react): 19.3.1
-- [react-dom](https://www.npmjs.com/package/react-dom): 19.3.1
+- [react](https://www.npmjs.com/package/react): 18.3.1
+- [react-dom](https://www.npmjs.com/package/react-dom): 18.3.1
 - [react-google-recaptcha-v3](https://www.npmjs.com/package/react-google-recaptcha-v3): ^1.11.0
-- [react-router-dom](https://www.npmjs.com/package/react-router-dom): ^7.18.5
-- [react-tilt](https://www.npmjs.com/package/react-tilt): ^1.0.2
+- [react-router-dom](https://www.npmjs.com/package/react-router-dom): ^7.18.7
 - [react-vertical-timeline-component](https://www.npmjs.com/package/react-vertical-timeline-component): ^4.0.0
 - [resend](https://www.npmjs.com/package/resend): ^6.38.1
 - [sonner](https://www.npmjs.com/package/sonner): ^2.0.8
 - [tailwind-merge](https://www.npmjs.com/package/tailwind-merge): ^3.7.0
 - [tailwindcss](https://www.npmjs.com/package/tailwindcss): ^4.3.3
-- [three](https://www.npmjs.com/package/three): ^0.187.0
+- [three](https://www.npmjs.com/package/three): ^0.170.0
 - [three-stdlib](https://www.npmjs.com/package/three-stdlib): ^2.36.1
-- [typescript](https://www.npmjs.com/package/typescript): ^7.0.2
+- [typescript](https://www.npmjs.com/package/typescript): ^5.9.3
 - [vite](https://www.npmjs.com/package/vite): ^8.3.8
 
 <!--- DEPENDENCIES_END --->
